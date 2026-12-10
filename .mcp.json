@@ -3,6 +3,10 @@
     "21st-dev": {
       "type": "http",
       "url": "https://21st.dev/api/mcp"
+    },
+    "perplexity": {
+      "type": "http",
+      "url": "https://api.perplexity.ai/mcp"
     }
   }
 }
